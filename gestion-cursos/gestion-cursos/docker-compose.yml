@@ -1,0 +1,9 @@
+services:
+  db-cursos:
+    image: mysql:8.0
+    container_name: mysql-cursos
+    environment:
+      MYSQL_DATABASE: cursos_db
+      MYSQL_ROOT_PASSWORD: root
+    ports:
+      - "3306:3306"
